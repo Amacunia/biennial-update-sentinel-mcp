@@ -3,8 +3,17 @@
   "name": "fr.amacunia/usdot-mcs150-biennial-update-deadline",
   "title": "USDOT MCS-150 Biennial Update Deadline Sentinel",
   "description": "When is a USDOT number's next MCS-150 biennial update due, and was the last one missed?",
-  "version": "0.4.5",
+  "version": "0.4.6",
   "websiteUrl": "https://mcs150.amacunia.fr/",
+  "icons": [
+    {
+      "src": "https://mcs150.amacunia.fr/icon.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "256x256"
+      ]
+    }
+  ],
   "repository": {
     "url": "https://github.com/Amacunia/biennial-update-sentinel-mcp",
     "source": "github"

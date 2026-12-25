@@ -12,7 +12,7 @@ No personal data is returned (no names, phones, e-mails or officers).
 ## At a glance
 
 - **MCP endpoint (streamable HTTP):** `https://mcs150.amacunia.fr/mcp`
-- Service version: 0.4.5
+- Service version: 0.4.6
 - **Official MCP Registry:** `fr.amacunia/usdot-mcs150-biennial-update-deadline`
 - **Free sample:** https://mcs150.amacunia.fr/v1/exemple
 - **Docs for agents:** https://mcs150.amacunia.fr/llms.txt and https://mcs150.amacunia.fr/openapi.json
